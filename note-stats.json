@@ -1,6 +1,6 @@
 {
   "user": "8192844",
-  "fetchedAt": "2026-12-08T07:39:07.759Z",
+  "fetchedAt": "2026-12-09T06:42:07.015Z",
   "ok": true,
   "articles": [
     {
@@ -38,7 +38,7 @@
     {
       "title": "人工膝関節置換術（TKA）後の症例レジュメを、評価から考察まで全部書いてみた",
       "url": "https://note.com/8192844/n/n6d384915185b",
-      "likes": 1,
+      "likes": 2,
       "comments": 0,
       "price": 0,
       "publishedAt": "2026-10-10T09:45:33+09:00"
@@ -86,7 +86,7 @@
   ],
   "totals": {
     "articles": 10,
-    "likes": 5,
+    "likes": 6,
     "comments": 0,
     "paid": 1
   }
